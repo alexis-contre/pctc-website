@@ -4431,15 +4431,182 @@
         }
       }
     </style>
+    <style>
+      /* PCTC opening week campaign */
+      .top-banner.opening-banner {
+        background: #d8c78f;
+        color: #090909;
+        padding: 0;
+      }
+      .top-banner.opening-banner a {
+        display: block;
+        padding: 10px 18px;
+        color: inherit;
+      }
+      .opening-banner a:hover {
+        background: #e5d5a3;
+      }
+      .opening-banner a:focus-visible,
+      .opening-week a:focus-visible,
+      .opening-mobile a:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: -3px;
+      }
+      .opening-hero-offer {
+        margin-top: 22px;
+        max-width: 660px;
+      }
+      .hero .opening-hero-offer p {
+        margin: 6px 0 0;
+        color: #eee;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .opening-hero-offer strong {
+        color: #d8c78f;
+        font-size: 13px;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+      }
+      .hero .opening-hero-offer + .hero-actions {
+        margin-top: 20px;
+      }
+      .opening-week {
+        padding: clamp(48px, 7vw, 90px) 0;
+        background: #0a0a0a;
+        border-block: 1px solid var(--gold-line);
+        scroll-margin-top: 120px;
+      }
+      .opening-week-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: clamp(28px, 6vw, 90px);
+      }
+      .opening-week h2 {
+        font-size: clamp(42px, 6vw, 78px);
+        line-height: 0.98;
+        margin: 12px 0 16px;
+      }
+      .opening-week h2 span {
+        color: var(--gold-soft);
+      }
+      .opening-week p {
+        color: #c5c5c5;
+        font-size: 15px;
+        line-height: 1.7;
+      }
+      .opening-week-date {
+        color: var(--gold-soft);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+      }
+      .opening-week-details {
+        border: 1px solid var(--gold-line);
+        background: #101010;
+        padding: clamp(20px, 3vw, 34px);
+      }
+      .opening-week-details h3 {
+        font-size: 25px;
+        margin-bottom: 14px;
+      }
+      .opening-week-details ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 22px;
+        display: grid;
+        gap: 10px;
+        color: #ddd;
+        font-size: 14px;
+      }
+      .opening-week-details li::before {
+        content: '✓';
+        color: var(--gold-soft);
+        margin-right: 10px;
+      }
+      .opening-week-details .btn {
+        width: 100%;
+      }
+      .opening-week-details .opening-note {
+        margin-top: 12px;
+        font-size: 12px;
+        color: #aaa;
+      }
+      .opening-membership {
+        margin-bottom: 20px;
+        padding: 24px;
+        border: 1px solid var(--gold-line);
+        background: #111;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      .opening-membership h3 {
+        font-size: clamp(24px, 3vw, 40px);
+        margin: 5px 0;
+      }
+      .opening-membership p {
+        color: #bbb;
+        font-size: 14px;
+      }
+      .opening-mobile {
+        display: none;
+      }
+      @media (max-width: 760px) {
+        .opening-week-layout {
+          grid-template-columns: 1fr;
+        }
+        .opening-membership .btn {
+          width: 100%;
+        }
+        .opening-mobile {
+          position: fixed;
+          inset: auto 0 0;
+          z-index: 1100;
+          background: #090909;
+          border-top: 1px solid var(--gold-line);
+          padding: 10px 15px calc(10px + env(safe-area-inset-bottom));
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+        }
+        .opening-mobile strong {
+          display: block;
+          color: var(--gold-soft);
+          font-size: 12px;
+          letter-spacing: 0.6px;
+        }
+        .opening-mobile small {
+          display: block;
+          color: #bbb;
+          font-size: 11px;
+        }
+        .opening-mobile .btn {
+          padding-inline: 13px;
+          min-height: 44px;
+          white-space: nowrap;
+        }
+        body {
+          padding-bottom: calc(72px + env(safe-area-inset-bottom));
+        }
+      }
+    </style>
   </head>
 
   <body>
     <a class="skip-link" href="#top">Skip to main content</a>
     <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     <div class="ambient-grid" aria-hidden="true"></div>
-    <div class="top-banner">
-      Now accepting our first 25 Founding Members. Train with a community that
-      knows your name.
+    <div class="top-banner opening-banner">
+      <a
+        href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+        >OPENING WEEK • TRAIN FOR FREE DECEMBER 14–20 • CLAIM YOUR SPOT ↗</a
+      >
     </div>
 
     <header id="siteHeader">
@@ -4475,8 +4642,10 @@
           <a href="#training">Training</a>
           <a href="#athletes">Athletes</a>
           <a href="about.html">About Us</a>
-          <a href="#contact" class="nav-cta"
-            >Start Today <span aria-hidden="true">↘</span></a
+          <a
+            class="nav-cta"
+            href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+            >Free Week <span aria-hidden="true">↗</span></a
           >
         </div>
       </nav>
@@ -4527,15 +4696,19 @@
                 progress.
               </p>
 
+              <div class="opening-hero-offer">
+                <strong>Opening week • December 14–20, 2026</strong>
+                <p>
+                  Your first week is on us. Try PERFORM and SWEAT at no cost.
+                  All fitness levels welcome.
+                </p>
+              </div>
               <div class="hero-actions">
-                <!-- <a
-                  href="https://portchestertraining.pushpress.com/landing/plans/plan_45a6e5e569c14b"
+                <a
                   class="btn"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Schedule a Free Intro Class</a
-                > -->
-                <a href="#programs" class="btn secondary-btn">View Programs</a>
+                  href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+                  >Claim Your Free Week</a
+                ><a href="#schedule" class="btn secondary-btn">View Schedule</a>
               </div>
 
               <div
@@ -4548,6 +4721,46 @@
                 <span>Founding Memberships</span>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="opening-week"
+        id="free-week"
+        aria-labelledby="opening-week-heading"
+      >
+        <div class="container opening-week-layout">
+          <div>
+            <div class="opening-week-date">
+              Exclusive opening week • December 14–20, 2026
+            </div>
+            <h2 id="opening-week-heading">
+              Your first week.<br /><span>On us.</span>
+            </h2>
+            <p>
+              Experience the training. Meet the coaches. Find your community.
+              Discover Port Chester Training Club with complimentary group
+              fitness classes during our opening week.
+            </p>
+          </div>
+          <div class="opening-week-details">
+            <h3>7 days. Zero cost.</h3>
+            <ul>
+              <li>PERFORM — 60-minute functional fitness</li>
+              <li>SWEAT — 45-minute conditioning</li>
+              <li>All fitness levels welcome</li>
+              <li>No membership commitment or automatic enrollment</li>
+            </ul>
+            <a
+              class="btn"
+              href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+              >Claim Your Free Week</a
+            >
+            <p class="opening-note">
+              First-time visitors only. Advance class reservations and a signed
+              waiver required. Subject to availability. Personal Training and
+              Sports Performance are not included.
+            </p>
           </div>
         </div>
       </section>
@@ -4694,6 +4907,20 @@
             </p>
           </div>
 
+          <div class="opening-membership">
+            <div>
+              <div class="opening-week-date">
+                Opening week only • December 14–20
+              </div>
+              <h3>Free Week Pass — $0</h3>
+              <p>Try PERFORM and SWEAT before choosing your membership.</p>
+            </div>
+            <a
+              class="btn"
+              href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+              >Reserve Your Free Pass</a
+            >
+          </div>
           <div class="membership-grid">
             <article class="membership-card featured">
               <span class="tag">Limited</span>
@@ -5138,15 +5365,36 @@
             <details>
               <summary>How do I get started?</summary>
               <p>
-                Book a
                 <a
-                  href="https://portchestertraining.pushpress.com/landing/plans/plan_45a6e5e569c14b"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >free intro class</a
+                  href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+                  >Claim your complimentary opening-week pass</a
                 >
                 or choose a <a href="#membership">membership</a> that fits your
                 schedule.
+              </p>
+            </details>
+            <details>
+              <summary>What does the free week include?</summary>
+              <p>
+                First-time visitors can try PERFORM and SWEAT group classes
+                December 14–20, 2026. Personal Training and Sports Performance
+                are not included.
+              </p>
+            </details>
+            <details>
+              <summary>How do I reserve a class?</summary>
+              <p>
+                Register for your free pass, then use the PushPress Members App
+                with your registration email to view the schedule and reserve
+                your class. Advance reservations and a signed waiver are
+                required. Class availability is limited.
+              </p>
+            </details>
+            <details>
+              <summary>Will I be charged after the free week?</summary>
+              <p>
+                No membership commitment or automatic enrollment. If you want to
+                continue training, choose a membership that fits your goals.
               </p>
             </details>
             <details>
@@ -5249,13 +5497,11 @@
               the membership option that best fits your goals.
             </p>
             <div class="ready-actions">
-              <!-- <a
-                href="https://portchestertraining.pushpress.com/landing/plans/plan_45a6e5e569c14b"
+              <a
                 class="btn"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Schedule a Free Intro Class</a
-              > -->
+                href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+                >Claim Your Free Week</a
+              >
               <a href="#membership" class="btn secondary-btn">Join</a>
             </div>
           </div>
@@ -5508,5 +5754,13 @@
           });
       })();
     </script>
+    <div class="opening-mobile">
+      <div><strong>TRAIN FOR FREE</strong><small>December 14–20</small></div>
+      <a
+        class="btn"
+        href="https://portchestertraining.pushpress.com/landing/plans/plan_4537701a4d1b4d"
+        >Claim Free Week</a
+      >
+    </div>
   </body>
 </html>
