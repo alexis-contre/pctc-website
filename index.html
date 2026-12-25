@@ -4516,17 +4516,52 @@
         }
       }
     </style>
+
+    <style id="pctc-new-year-promotion">
+      .top-banner.new-year-banner { background: #c8b18b; color: #090909; }
+      .new-year-banner a:hover { background: #ddc8a4; }
+      .hero .new-year-title { font-size: clamp(3rem, 5.3vw, 5.8rem) !important; }
+      .hero .new-year-title .hero-title-line { white-space: normal; }
+      .hero .new-year-offer {
+        margin-top: 22px;
+        color: #c8b18b;
+        font-size: clamp(1.45rem, 3vw, 2.35rem);
+        line-height: 1.15;
+        font-weight: 900;
+        letter-spacing: -.035em;
+        text-transform: uppercase;
+      }
+      .hero .new-year-support { margin-top: 12px !important; }
+      .hero .hero-actions { margin-top: 24px; }
+      .btn.new-year-btn, .cta-btn.new-year-btn {
+        background: #c8b18b !important;
+        border-color: #c8b18b !important;
+        color: #090909 !important;
+        box-shadow: none !important;
+      }
+      .btn.new-year-btn:hover, .cta-btn.new-year-btn:hover {
+        background: #ddc8a4 !important;
+        border-color: #ddc8a4 !important;
+      }
+      .new-year-btn:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+      .trial-card .new-year-kicker {
+        font-size: 11px; font-weight: 800; letter-spacing: .08em;
+        text-transform: uppercase; color: #c8b18b; margin-bottom: 10px;
+      }
+      @media (max-width: 760px) {
+        .hero .new-year-title { font-size: clamp(2.45rem, 10vw, 4rem) !important; }
+        .hero .new-year-offer { margin-top: 16px; }
+        .hero .hero-actions { gap: 10px; }
+      }
+    </style>
   </head>
 
   <body>
     <a class="skip-link" href="#top">Skip to main content</a>
     <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     <div class="ambient-grid" aria-hidden="true"></div>
-    <div class="top-banner founding-banner">
-      <a
-        href="https://portchestertraining.pushpress.com/landing/plans/plan_dc5e11ac57dc4a"
-        >FOUNDING MEMBERSHIP • $150/MONTH FOR THE FIRST YEAR ↗</a
-      >
+    <div class="top-banner founding-banner new-year-banner">
+      <a href="https://portchestertraining.pushpress.com/landing/plans/plan_778123eeb0a147/eyJzdGFydF9kYXRlIjoiMDEvMDIvMjAyNyJ9">NEW YEAR’S SPECIAL • 3-DAY FREE TRIAL PASS • STARTS JANUARY 2 ↗</a>
     </div>
 
     <header id="siteHeader">
@@ -4564,8 +4599,8 @@
           <a href="about.html">About Us</a>
           <a
             class="nav-cta"
-            href="https://portchestertraining.pushpress.com/landing/plans/plan_dc5e11ac57dc4a"
-            >Join Now <span aria-hidden="true">↗</span></a
+            href="https://portchestertraining.pushpress.com/landing/plans/plan_778123eeb0a147/eyJzdGFydF9kYXRlIjoiMDEvMDIvMjAyNyJ9"
+            >Claim Free Pass <span aria-hidden="true">↗</span></a
           >
         </div>
       </nav>
@@ -4600,28 +4635,25 @@
           <div class="hero-shell">
             <div class="hero-content">
               <div class="eyebrow">
-                Port Chester • Strength • Conditioning • Performance
+                New Year’s Special • Starting January 2, 2027
               </div>
 
-              <h1 class="hero-title">
-                <span class="hero-title-line">Train With Purpose.</span>
-                <span class="hero-title-line hero-title-accent"
-                  >Perform For Life.</span
-                >
+              <h1 class="hero-title new-year-title">
+                <span class="hero-title-line">Discover Your</span>
+                <span class="hero-title-line hero-title-accent">New Training Club.</span>
               </h1>
 
-              <p class="hero-support">
-                Strength training, conditioning, sports performance, and
-                personal training — coached with purpose and built for real
-                progress.
+              <div class="new-year-offer">3-Day Free Trial Pass</div>
+              <p class="hero-support new-year-support">
+                Three days. Yours to try. Experience three coach-led PERFORM or SWEAT classes
+                within seven days, starting January 2. All fitness levels welcome. No payment or
+                membership commitment required.
               </p>
 
               <div class="hero-actions">
-                <a
-                  class="btn"
-                  href="https://portchestertraining.pushpress.com/landing/plans/plan_dc5e11ac57dc4a"
-                  >Become a Founding Member</a
-                ><a href="#schedule" class="btn secondary-btn">View Schedule</a>
+                <a class="btn new-year-btn" href="https://portchestertraining.pushpress.com/landing/plans/plan_778123eeb0a147/eyJzdGFydF9kYXRlIjoiMDEvMDIvMjAyNyJ9">Claim Your Free Pass</a>
+                <a class="btn secondary-btn" href="https://portchestertraining.pushpress.com/landing/plans/plan_dc5e11ac57dc4a">Become a Founding Member</a>
+                <a href="#schedule" class="btn secondary-btn">View Schedule</a>
               </div>
 
               <div
@@ -4783,10 +4815,12 @@
           <div class="membership-grid">
             <article class="membership-card trial-card">
               <div class="card-title-area">
-                <h3>Free Trial</h3>
+                <p class="new-year-kicker">New Year’s Special • Starts January 2, 2027</p>
+                <h3>3-Day Free Trial Pass</h3>
                 <p class="trial-description">
-                  New to PCTC? Experience our coach-led group fitness classes
-                  and training community before choosing a membership.
+                  Three days. Yours to try. Reserve three complimentary PERFORM or SWEAT classes
+                  and use them within seven days of the January 2 start date. Expert coaching,
+                  workouts for all fitness levels, and no membership commitment.
                 </p>
               </div>
               <div class="trial-action">
@@ -4794,11 +4828,11 @@
                   <div class="price">$0</div>
                 </div>
                 <a
-                  href="https://portchestertraining.pushpress.com/landing/plans/plan_45a6e5e569c14b"
-                  class="cta-btn"
+                  href="https://portchestertraining.pushpress.com/landing/plans/plan_778123eeb0a147/eyJzdGFydF9kYXRlIjoiMDEvMDIvMjAyNyJ9"
+                  class="cta-btn new-year-btn"
                   target="_blank"
                   rel="noopener noreferrer"
-                  >Start Your Free Trial</a
+                  >Claim Your Free Pass</a
                 >
               </div>
             </article>
@@ -5214,8 +5248,8 @@
               <div class="number">2</div>
               <h3>Book Your Session</h3>
               <p>
-                Choose a membership or drop-in for group classes, or contact us
-                to schedule personal training or Sports Performance.
+                Claim your free three-class pass, choose a membership or drop-in,
+                or contact us to schedule personal training or Sports Performance.
               </p>
             </article>
 
@@ -5240,9 +5274,17 @@
             <details>
               <summary>How do I get started?</summary>
               <p>
-                Choose a <a href="#membership">membership or drop-in</a> and
-                sign up through PushPress. Then book your first class.
+                Claim the <a href="https://portchestertraining.pushpress.com/landing/plans/plan_778123eeb0a147/eyJzdGFydF9kYXRlIjoiMDEvMDIvMjAyNyJ9">New Year’s 3-Day Free Trial Pass</a>
+                or choose a <a href="#membership">membership or drop-in</a>. Register through
+                PushPress and book your first class.
               </p>
+            </details>
+            <details>
+              <summary>How does the New Year’s free trial pass work?</summary>
+              <p>Claim your free pass now and start on January 2, 2027. You have seven
+                days from that start date to attend three PERFORM or SWEAT classes of your choice.
+                No payment or membership commitment is required. Reserve each class in the
+                PushPress Members App using your registration email.</p>
             </details>
             <details>
               <summary>How do I reserve a class?</summary>
@@ -5347,18 +5389,13 @@
             <div class="section-kicker">Port Chester, New York</div>
             <h2>Ready to Start?</h2>
             <p>
-              Join as a founding member for unlimited PERFORM and SWEAT classes,
-              including weekends, or explore all membership options.
+              Discover your new training club with three free PERFORM or SWEAT classes
+              starting January 2, or explore our Founding Membership for unlimited training.
             </p>
             <div class="ready-actions">
-              <a
-                class="btn"
-                href="https://portchestertraining.pushpress.com/landing/plans/plan_dc5e11ac57dc4a"
-                >Become a Founding Member</a
-              >
-              <a href="#membership" class="btn secondary-btn"
-                >View Memberships</a
-              >
+              <a class="btn new-year-btn" href="https://portchestertraining.pushpress.com/landing/plans/plan_778123eeb0a147/eyJzdGFydF9kYXRlIjoiMDEvMDIvMjAyNyJ9">Claim Your Free Pass</a>
+              <a class="btn secondary-btn" href="https://portchestertraining.pushpress.com/landing/plans/plan_dc5e11ac57dc4a">Become a Founding Member</a>
+              <a href="#membership" class="btn secondary-btn">View Memberships</a>
             </div>
           </div>
 
